@@ -1,7 +1,7 @@
-**# mini_project 주제**  
+# mini_project 주제  
 과일 관리 프로그램
 
-**## Program Menu**
+## Program Menu
 1. CRUD - 예찬
 2. 데이터 파일 저장 / 읽어오기 - 성환
 3. 이름으로 과일 정보 검색 - 성환
